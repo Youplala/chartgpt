@@ -21,6 +21,18 @@ app = dash.Dash(
 )
 server = app.server
 
+# Visit counter: no cookie, and only on the public address.
+app.index_string = app.index_string.replace(
+    "{%css%}",
+    """{%css%}
+        <script
+            defer
+            src="https://stats.eliebrosset.com/m.js"
+            data-website-id="1276b107-cde2-4720-81e4-680f3227b8c5"
+            data-domains="chartgpt.eliebrosset.com"
+        ></script>""",
+)
+
 
 body = dmc.Stack(
     [
@@ -158,7 +170,7 @@ header = dmc.Center(
             width=300,
             m=20,
         ),
-        href="https://github.com/chatgpt/chart",
+        href="https://github.com/Youplala/chartgpt",
         style={"textDecoration": "none"},
     )
 )
@@ -180,7 +192,7 @@ socials = dmc.Affix(
             dmc.ActionIcon(
                 html.A(
                     DashIconify(icon="mdi:github", width=25),
-                    href="https://github.com/chatgpt/chart",
+                    href="https://github.com/Youplala/chartgpt",
                     style={"color": "black"},
                 ),
             ),

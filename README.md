@@ -18,7 +18,7 @@ pinned: false
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Qwen2.5-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
 
-**[Try it Live](https://huggingface.co/spaces)** • **[Documentation](#how-it-works)** • **[Report Bug](https://github.com/chatgpt/chart/issues)**
+**[Try it Live](https://chartgpt.eliebrosset.com)** • **[Documentation](#how-it-works)** • **[Report Bug](https://github.com/Youplala/chartgpt/issues)**
 
 </div>
 
